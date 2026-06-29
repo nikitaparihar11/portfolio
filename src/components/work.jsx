@@ -1,4 +1,4 @@
-import "./Work.css";
+import "./work.css";
 
 import coffee from "../assets/coffee.png";
 import aamras from "../assets/aamras.png";
