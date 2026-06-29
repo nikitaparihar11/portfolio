@@ -1,0 +1,363 @@
+/* ============================
+   CERTIFICATES SECTION
+============================ */
+
+.certificates {
+  background: #160306;
+  padding: 110px 8%;
+}
+
+.certificate-container {
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* ============================
+   HEADING
+============================ */
+
+.cert-heading {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.cert-heading p {
+  color: #cf5d78;
+  letter-spacing: 5px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.cert-heading h2 {
+  margin-top: 15px;
+  font-size: 64px;
+  color: #fff4ea;
+  font-weight: 700;
+}
+
+.cert-heading span {
+  color: #c71d4f;
+}
+
+.heading-line {
+  width: 100px;
+  height: 3px;
+  background: #c71d4f;
+  margin: 20px auto;
+  border-radius: 50px;
+}
+
+.cert-heading h4 {
+  color: #bba39c;
+  max-width: 650px;
+  margin: auto;
+  margin-top: 20px;
+  line-height: 1.8;
+  font-weight: 400;
+}
+
+/* ============================
+   GRID
+============================ */
+
+.certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 45px;
+}
+
+/* ============================
+   CARD
+============================ */
+
+.certificate-card {
+  display: flex;
+  flex-direction: column;
+  transition: 0.45s;
+}
+
+.certificate-card:hover {
+  transform: translateY(-10px);
+}
+
+/* ============================
+   IMAGE CONTAINER
+============================ */
+
+.certificate-image {
+  position: relative;
+  overflow: hidden;
+
+  height: 420px;
+
+  border-radius: 24px;
+
+  background: white;
+
+  border: 1px solid rgba(255,255,255,.08);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow: 0 0 30px rgba(199,29,79,.12);
+
+  transition: .4s;
+}
+
+.certificate-card:hover .certificate-image {
+  box-shadow:
+      0 0 25px rgba(199,29,79,.45),
+      0 0 60px rgba(199,29,79,.15);
+}
+
+/* ============================
+   IMAGE
+============================ */
+
+.certificate-image img {
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  padding: 18px;
+
+  transition: .6s;
+
+}
+
+.certificate-card:hover img {
+
+  transform: scale(1.05);
+
+}
+
+/* ============================
+   OVERLAY
+============================ */
+
+.certificate-overlay {
+
+  position: absolute;
+
+  inset: 0;
+
+  background: rgba(14,0,5,.78);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  opacity: 0;
+
+  transition: .45s;
+
+}
+
+.certificate-card:hover .certificate-overlay {
+
+  opacity: 1;
+
+}
+
+/* ============================
+   BUTTON
+============================ */
+
+.view-btn {
+
+  text-decoration: none;
+
+  color: white;
+
+  background: rgba(255,255,255,.12);
+
+  backdrop-filter: blur(8px);
+
+  border: 1px solid rgba(255,255,255,.18);
+
+  padding: 16px 34px;
+
+  border-radius: 40px;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  transform: translateY(25px);
+
+  transition: .35s;
+
+}
+
+.certificate-card:hover .view-btn {
+
+  transform: translateY(0);
+
+}
+
+.view-btn:hover {
+
+  background: #c71d4f;
+
+  color: white;
+
+}
+
+/* ============================
+   INFO
+============================ */
+
+.certificate-info {
+
+  text-align: center;
+
+  padding-top: 25px;
+
+}
+
+.certificate-info h3 {
+
+  color: #fff4ea;
+
+  font-size: 28px;
+
+  margin-bottom: 10px;
+
+}
+
+.certificate-info span {
+
+  color: #cf5d78;
+
+  letter-spacing: 2px;
+
+  font-size: 15px;
+
+}
+
+/* ============================
+   MORE CERTIFICATES
+============================ */
+
+.more-certificates {
+
+  margin-top: 80px;
+
+  display: flex;
+
+  justify-content: center;
+
+}
+
+.more-certificates p {
+
+  border: 1px solid #7b2a41;
+
+  color: #ff92ab;
+
+  padding: 16px 36px;
+
+  border-radius: 50px;
+
+  transition: .3s;
+
+}
+
+.more-certificates p:hover {
+
+  background: #c71d4f;
+
+  color: white;
+
+}
+
+/* ============================
+   TABLET
+============================ */
+
+@media (max-width: 992px) {
+
+  .certificate-grid {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .cert-heading h2 {
+
+    font-size: 52px;
+
+  }
+
+}
+
+/* ============================
+   MOBILE
+============================ */
+
+@media (max-width: 768px) {
+
+  .certificates {
+
+    padding: 80px 25px;
+
+  }
+
+  .cert-heading h2 {
+
+    font-size: 40px;
+
+  }
+
+  .cert-heading h4 {
+
+    font-size: 15px;
+
+  }
+
+  .certificate-image {
+
+    height: 320px;
+
+  }
+
+  .certificate-info h3 {
+
+    font-size: 22px;
+
+  }
+
+}
+
+/* ============================
+   SMALL MOBILE
+============================ */
+
+@media (max-width: 480px) {
+
+  .cert-heading h2 {
+
+    font-size: 34px;
+
+  }
+
+  .certificate-image {
+
+    height: 250px;
+
+  }
+
+  .view-btn {
+
+    width: 200px;
+
+    text-align: center;
+
+  }
+
+}

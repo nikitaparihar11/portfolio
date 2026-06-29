@@ -1,0 +1,272 @@
+/* ===========================
+   CONTACT SECTION
+=========================== */
+
+.contact {
+  background: #140305;
+  padding: 110px 8%;
+}
+
+.contact-container {
+  max-width: 1350px;
+  margin: auto;
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+.contact-heading {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.contact-heading p {
+  color: #cf5b79;
+  letter-spacing: 5px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.contact-heading h2 {
+  margin-top: 15px;
+  font-size: 64px;
+  color: #fff4ea;
+}
+
+.contact-heading span {
+  color: #c71d4f;
+}
+
+.heading-line {
+  width: 100px;
+  height: 3px;
+  background: #c71d4f;
+  margin: 20px auto;
+  border-radius: 50px;
+}
+
+.contact-heading h4 {
+  max-width: 650px;
+  margin: auto;
+  color: #bba39c;
+  line-height: 1.8;
+  font-weight: 400;
+}
+
+/* ===========================
+   Layout
+=========================== */
+
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 60px;
+  align-items: start;
+}
+
+/* ===========================
+   Left Card
+=========================== */
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.info-card {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  background: #22070b;
+  padding: 24px;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,.06);
+  transition: .35s;
+}
+
+.info-card:hover {
+  transform: translateY(-6px);
+  border-color: #c71d4f;
+}
+
+.icon {
+  color: #c71d4f;
+  font-size: 28px;
+  min-width: 30px;
+}
+
+.info-card h3 {
+  color: #fff4ea;
+  margin-bottom: 6px;
+  font-size: 20px;
+}
+
+.info-card p,
+.info-card a {
+  color: #d4c1b9;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.info-card a:hover {
+  color: #ff8aa8;
+}
+
+/* ===========================
+   Social Icons
+=========================== */
+
+.social-links {
+  display: flex;
+  gap: 18px;
+  margin-top: 10px;
+}
+
+.social-links a {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #22070b;
+  color: #fff4ea;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  text-decoration: none;
+  border: 1px solid rgba(255,255,255,.06);
+  transition: .35s;
+}
+
+.social-links a:hover {
+  background: #c71d4f;
+  transform: translateY(-5px);
+}
+
+/* ===========================
+   Form
+=========================== */
+
+.contact-form {
+  background: #22070b;
+  padding: 35px;
+  border-radius: 24px;
+  border: 1px solid rgba(255,255,255,.06);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  background: #140305;
+  border: 1px solid rgba(255,255,255,.08);
+  padding: 16px 18px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  color: white;
+  outline: none;
+  font-size: 16px;
+  transition: .3s;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #9c8b86;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #c71d4f;
+  box-shadow: 0 0 15px rgba(199,29,79,.25);
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 170px;
+}
+
+.contact-form button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #c71d4f;
+  color: white;
+  border: none;
+  padding: 16px 34px;
+  border-radius: 40px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: .35s;
+}
+
+.contact-form button:hover {
+  transform: translateY(-4px);
+  background: #df2e62;
+}
+
+/* ===========================
+   Tablet
+=========================== */
+
+@media (max-width: 992px) {
+
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-heading h2 {
+    font-size: 52px;
+  }
+
+}
+
+/* ===========================
+   Mobile
+=========================== */
+
+@media (max-width:768px){
+
+  .contact{
+    padding:80px 25px;
+  }
+
+  .contact-heading h2{
+    font-size:40px;
+  }
+
+  .contact-heading h4{
+    font-size:15px;
+  }
+
+  .contact-form{
+    padding:25px;
+  }
+
+  .contact-form button{
+    width:100%;
+    justify-content:center;
+  }
+
+}
+
+/* ===========================
+   Small Mobile
+=========================== */
+
+@media (max-width:480px){
+
+  .contact-heading h2{
+    font-size:34px;
+  }
+
+  .social-links{
+    justify-content:center;
+  }
+
+  .info-card{
+    flex-direction:column;
+    text-align:center;
+  }
+
+}
